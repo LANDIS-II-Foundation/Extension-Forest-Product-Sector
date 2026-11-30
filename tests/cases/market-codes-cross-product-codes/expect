@@ -1,0 +1,8 @@
+# SimpleTier1 with the markets of Sawnwood (104) and Panels (106) numbered 106
+# and 104, so each product's code is the other's market code. A market code
+# only labels a market, so the output is the example's with those market codes.
+# The market-output lookup compared the product with the market code and the
+# market with the product code, so it added Panels' carbon to Sawnwood's market
+# output, and Panels (209) made no secondary product.
+exit_zero: yes
+matches_recorded: FPS_raw_out.recorded.csv
