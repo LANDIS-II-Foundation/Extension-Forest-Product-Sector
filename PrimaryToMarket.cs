@@ -238,7 +238,7 @@ namespace Landis.Extension.FPS
         {
             foreach (MarketOutput po in lMP)
             {
-                if ((po.MarketOutputYear == iyr) && (po.MarketOutputType == imark) && (po.MarketOutputPool == icode))
+                if ((po.MarketOutputYear == iyr) && (po.MarketOutputType == icode) && (po.MarketOutputPool == imark))
                         { return po; }
             }
             return null;
